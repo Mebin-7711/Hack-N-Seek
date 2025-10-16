@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RS Clue — Decode the Binary</title>
+  <style>
+    :root{
+      --bg:#060606; --panel:#0f1720; --accent:#7CFC00; --muted:#9aa4a6;
+      font-family: 'Courier New', Courier, monospace;
+    }
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#020202,#081018);color:var(--accent)}
+    .wrap{min-height:100%;display:flex;align-items:center;justify-content:center;padding:32px}
+    .card{background:var(--panel);border-radius:16px;padding:36px 44px;box-shadow:0 10px 30px rgba(0,0,0,.6);text-align:center;max-width:720px}
+    h1{margin:0 0 8px;font-size:20px;letter-spacing:1px;color:var(--accent)}
+    .emoji-line{font-size:36px;margin:8px 0}
+    .binary{display:inline-block;padding:18px 28px;border-radius:12px;background:rgba(255,255,255,0.03);font-size:40px;letter-spacing:6px}
+    .group{opacity:0.98}
+    .caption{color:var(--muted);margin-top:18px;font-size:16px}
+    .hint{margin-top:20px;background:rgba(124,252,0,0.04);padding:12px;border-radius:10px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="main">
+      <h1>🔎 Decode the BCD (8-4-2-1) — find the next room</h1>
+      <div class="emoji-line">🏁 🔐 🏆</div>
+
+      <!-- Primary binary display (BCD: each decimal digit in 4 bits) -->
+      <div class="binary" aria-hidden="false">
+        <span class="group">0011</span>
+        <span style="margin-left:12px" class="group">0000</span>
+        <span style="margin-left:12px" class="group">0110</span>
+      </div>
+
+      <p class="caption">Got this. Got it. Got treasure. 🪙</p>
+
+      <div class="hint">
+        Decode this binary number using the <em>8‑4‑2‑1 method</em> and head to that room to <strong>unlock your next round!</strong>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
